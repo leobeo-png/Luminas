@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\LeoBeo\\Documents\\Luminas\\hardware\\luminas_receiver\\luminas_receiver.kicad_sch")
-		(date "2026-11-21T19:19:55")
+		(date "2026-11-22T18:43:06")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -690,14 +690,14 @@
 		)
 		(comp
 			(ref "R1")
-			(value "47k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(value "4.7k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C25819")
+					(name "LCSC Part") "C17673")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -711,7 +711,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C25819")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -750,14 +750,14 @@
 		)
 		(comp
 			(ref "R2")
-			(value "47k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(value "4.7k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C25819")
+					(name "LCSC Part") "C17673")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -771,7 +771,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C25819")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -810,14 +810,14 @@
 		)
 		(comp
 			(ref "R3")
-			(value "47k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(value "4.7k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C25819")
+					(name "LCSC Part") "C17673")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -831,7 +831,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C25819")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -870,14 +870,14 @@
 		)
 		(comp
 			(ref "R4")
-			(value "47k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(value "4.7k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C25819")
+					(name "LCSC Part") "C17673")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -891,7 +891,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C25819")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -930,14 +930,14 @@
 		)
 		(comp
 			(ref "R5")
-			(value "47k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(value "4.7k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C25819")
+					(name "LCSC Part") "C17673")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -951,7 +951,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C25819")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -990,14 +990,14 @@
 		)
 		(comp
 			(ref "R6")
-			(value "47k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(value "4.7k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C25819")
+					(name "LCSC Part") "C17673")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1011,7 +1011,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C25819")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -1460,7 +1460,7 @@
 		)
 		(library
 			(logical "EasyEDA")
-			(uri "${KICAD_3RD_PARTY}/EasyEDA.kicad_sym")
+			(uri "${KIPRJMOD}/../easyeda.kicad_sym")
 		)
 		(library
 			(logical "Mechanical")

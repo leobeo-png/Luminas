@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\LeoBeo\\Documents\\Luminas\\hardware\\luminas_main\\luminas_main.kicad_sch")
-		(date "2026-11-21T19:20:36")
+		(date "2026-11-22T18:43:50")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -10577,7 +10577,7 @@
 		)
 		(library
 			(logical "EasyEDA")
-			(uri "${KICAD_3RD_PARTY}/EasyEDA.kicad_sym")
+			(uri "${KIPRJMOD}/../easyeda.kicad_sym")
 		)
 		(library
 			(logical "MCU_Module")
@@ -10593,7 +10593,7 @@
 		)
 		(library
 			(logical "luminas")
-			(uri "C:/Users/LeoBeo/Documents/Luminas/hardware/luminas.kicad_sym")
+			(uri "${KIPRJMOD}/../luminas.kicad_sym")
 		)
 	)
 	(nets

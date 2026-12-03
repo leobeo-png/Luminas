@@ -3,36 +3,12 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(property "Reference" "REF**"
-		(at -0.1 -17.125 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "a6a00aa6-83c6-46df-93f1-8c80c0e139cb")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-		)
-	)
-	(property "Value" "TouchPad_20.75x29.5mm"
-		(at 0 -15.8 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "791f86ac-5253-4018-9bdf-b0be4ba6d603")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "72bbccb4-f106-4162-9768-b8aa6fdd6ceb")
+		(uuid "c7c1bdbc-fcc9-4d0a-b4bc-c8f2191db155")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +21,31 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9a08767d-a5db-40bc-9be9-34076f77245f")
+		(uuid "2d67ece4-a92c-4d7a-8092-218357e5bfd1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Reference" "REF**"
+		(at -0.1 -20.965 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "67562bc1-af81-4a87-9668-c312cc729d32")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TouchPad_20.75x29.5mm"
+		(at 0 -19.64 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "73cbc9cf-b866-4860-81b5-07d204d1d59e")
 		(effects
 			(font
 				(size 1 1)
@@ -56,21 +56,22 @@
 	(attr smd exclude_from_pos_files exclude_from_bom)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
-		(start -10.575 -14.95)
-		(end 10.575 14.95)
+		(start -10.575 -18.7)
+		(end 10.575 18.7)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "6527105f-d0f3-477b-8834-dd25c119c512")
+		(uuid "2e4c1d2f-4a22-44e2-9d45-d0e3796c211e")
 	)
-	(pad "1" smd rect
+	(pad "1" smd roundrect
 		(at 0 0)
-		(size 20.75 29.5)
+		(size 20.75 37)
 		(layers "F.Cu")
-		(uuid "048a8dd6-b2bc-4ceb-b445-4e9e96b96241")
+		(roundrect_rratio 0.004819277108)
+		(uuid "cd2aa636-1648-4189-bcb0-c2d5b2e7e26e")
 	)
 	(embedded_fonts no)
 )

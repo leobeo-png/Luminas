@@ -5,6 +5,7 @@
 *.kicad_pcb-bak
 sch/*.kicad_sch-bak
 hardware/*/.history
+*.lck
 *_autosave-*
 \#auto_saved_files\#
 
@@ -12,3 +13,5 @@ hardware/*/.history
 gerber/
 *.zip
 stm32/.metadata
+hardware/luminas_main/test
+hardware/luminas_main/_restore*

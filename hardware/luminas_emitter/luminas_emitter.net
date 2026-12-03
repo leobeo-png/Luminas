@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\LeoBeo\\Documents\\Luminas\\hardware\\luminas_emitter\\luminas_emitter.kicad_sch")
-		(date "2026-11-21T19:20:14")
+		(date "2026-11-22T18:43:28")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -1107,14 +1107,14 @@
 		)
 		(comp
 			(ref "R1")
-			(value "36Ω")
-			(footprint "Resistor_SMD:R_1210_3225Metric")
+			(value "47Ω")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C105008")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_1210_3225Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1128,7 +1128,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C105008")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1167,14 +1167,14 @@
 		)
 		(comp
 			(ref "R2")
-			(value "36Ω")
-			(footprint "Resistor_SMD:R_1210_3225Metric")
+			(value "47Ω")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C105008")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_1210_3225Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1188,7 +1188,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C105008")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1227,14 +1227,14 @@
 		)
 		(comp
 			(ref "R3")
-			(value "36Ω")
-			(footprint "Resistor_SMD:R_1210_3225Metric")
+			(value "47Ω")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C105008")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_1210_3225Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1248,7 +1248,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C105008")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1288,13 +1288,13 @@
 		(comp
 			(ref "R4")
 			(value "47Ω")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C23182")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1308,7 +1308,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C23182")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1348,13 +1348,13 @@
 		(comp
 			(ref "R5")
 			(value "47Ω")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C23182")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1368,7 +1368,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C23182")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1408,13 +1408,13 @@
 		(comp
 			(ref "R6")
 			(value "47Ω")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C23182")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1428,7 +1428,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C23182")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1647,14 +1647,14 @@
 		)
 		(comp
 			(ref "R10")
-			(value "36Ω")
-			(footprint "Resistor_SMD:R_1210_3225Metric")
+			(value "47Ω")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C105008")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_1210_3225Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1668,7 +1668,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C105008")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1707,14 +1707,14 @@
 		)
 		(comp
 			(ref "R11")
-			(value "36Ω")
-			(footprint "Resistor_SMD:R_1210_3225Metric")
+			(value "47Ω")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C105008")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_1210_3225Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1728,7 +1728,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C105008")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1767,14 +1767,14 @@
 		)
 		(comp
 			(ref "R12")
-			(value "36Ω")
-			(footprint "Resistor_SMD:R_1210_3225Metric")
+			(value "47Ω")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C105008")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_1210_3225Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1788,7 +1788,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C105008")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1828,13 +1828,13 @@
 		(comp
 			(ref "R13")
 			(value "47Ω")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C23182")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1848,7 +1848,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C23182")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1888,13 +1888,13 @@
 		(comp
 			(ref "R14")
 			(value "47Ω")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C23182")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1908,7 +1908,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C23182")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -1948,13 +1948,13 @@
 		(comp
 			(ref "R15")
 			(value "47Ω")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "LCSC Part") "C23182")
+					(name "LCSC Part") "C17714")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1968,7 +1968,7 @@
 			)
 			(property
 				(name "LCSC Part")
-				(value "C23182")
+				(value "C17714")
 			)
 			(property
 				(name "Sheetname")
@@ -2674,7 +2674,7 @@
 		)
 		(library
 			(logical "EasyEDA")
-			(uri "${KICAD_3RD_PARTY}/EasyEDA.kicad_sym")
+			(uri "${KIPRJMOD}/../easyeda.kicad_sym")
 		)
 		(library
 			(logical "Mechanical")
