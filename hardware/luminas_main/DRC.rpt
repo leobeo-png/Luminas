@@ -1,62 +1,64 @@
 ** Drc report for luminas_main.kicad_pcb **
-** Created on 2026-12-04T13:18:07 **
+** Created on 2026-12-04T19:22:15 **
 ** Report includes: Errors, Warnings **
 
-** Found 42 DRC violations **
+** Found 19 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
+    @(100.9250 mm, 205.7000 mm): Pad 2 [GND] of C7 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
+    @(38.2368 mm, 221.3800 mm): Pad 38 [GND] of A2 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer In1.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(30.0000 mm, 110.0000 mm): Zone 'GND' [GND] on In1.Cu, priority 0
+    @(36.7500 mm, 227.7210 mm): PTH pad 2 [GND] of J2
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
+    @(96.8000 mm, 196.7500 mm): Pad 2 [GND] of R10 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
+    @(50.9368 mm, 221.3800 mm): Pad 33 [GND] of A2 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
+    @(63.6367 mm, 221.3800 mm): Pad 28 [GND] of A2 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
+    @(76.3367 mm, 221.3800 mm): Pad 23 [GND] of A2 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
+    @(233.4000 mm, 206.2500 mm): Pad 2 [GND] of C8 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
+    @(339.2250 mm, 206.0000 mm): Pad 2 [GND] of C10 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
+    @(63.6367 mm, 202.0000 mm): Pad 13 [GND] of A2 on B.Cu
 [starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
     @(45.9200 mm, 198.0000 mm): PTH pad 1 [GND] of J6
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(100.9250 mm, 205.7000 mm): Pad 2 [GND] of C7 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(96.8000 mm, 196.7500 mm): Pad 2 [GND] of R10 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(63.6367 mm, 202.0000 mm): Pad 13 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(36.9200 mm, 198.0000 mm): PTH pad 1 [GND] of J5
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(76.3367 mm, 221.3800 mm): Pad 23 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(63.6367 mm, 221.3800 mm): Pad 28 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(233.4000 mm, 206.2500 mm): Pad 2 [GND] of C8 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(50.9368 mm, 221.3800 mm): Pad 33 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(339.2250 mm, 206.0000 mm): Pad 2 [GND] of C10 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(38.2368 mm, 221.3800 mm): Pad 38 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
+    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
     @(33.3000 mm, 205.7750 mm): Pad 2 [GND] of C12 on F.Cu
-[via_dangling]: Via is not connected or connected on only one layer
-    Local override; warning
-    @(37.0000 mm, 195.7500 mm): Via [GND] on F.Cu - B.Cu
-[via_dangling]: Via is not connected or connected on only one layer
-    Local override; warning
-    @(46.0000 mm, 195.7500 mm): Via [GND] on F.Cu - B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
+    @(36.7500 mm, 227.7210 mm): PTH pad 2 [GND] of J2
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
+    @(36.7500 mm, 227.7210 mm): PTH pad 2 [GND] of J2
 [lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
     Local override; warning
     @(101.7000 mm, 205.7000 mm): Footprint C7
@@ -72,260 +74,12 @@
 [lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'
     Local override; warning
     @(229.5000 mm, 199.1750 mm): Footprint R11
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(231.0000 mm, 207.8500 mm): Reference field of R14
-    @(233.0230 mm, 207.3880 mm): Reference field of U2
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(235.9900 mm, 199.6156 mm): Segment of C9 on F.Silkscreen
-    @(235.0700 mm, 199.4750 mm): Reference field of C9
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(73.1700 mm, 226.5000 mm): Reference field of J9
-    @(85.9600 mm, 230.9600 mm): Rectangle of J8 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(79.6500 mm, 232.0500 mm): Reference field of J8
-    @(84.0000 mm, 232.0000 mm): Segment of SW1 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(43.3800 mm, 199.3800 mm): Segment of J5 on F.Silkscreen
-    @(43.5400 mm, 198.0000 mm): Reference field of J6
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(48.3625 mm, 239.4000 mm): Reference field of C3
-    @(49.4125 mm, 239.5000 mm): Reference field of R5
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(47.2271 mm, 238.7650 mm): Segment of R5 on F.Silkscreen
-    @(46.1375 mm, 239.3000 mm): Reference field of R3
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(57.0623 mm, 227.0225 mm): Segment of R20 on F.Silkscreen
-    @(57.0000 mm, 227.1520 mm): Reference field of TP7
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(38.9768 mm, 242.0000 mm): Reference field of H1
-    @(40.0000 mm, 243.0000 mm): Circle of TP4 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(377.4000 mm, 115.0000 mm): Circle of TP1 on F.Silkscreen
-    @(376.9270 mm, 114.9900 mm): Reference field of U35
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(341.7700 mm, 199.4000 mm): Reference field of C11
-    @(342.6900 mm, 199.5406 mm): Segment of C11 on F.Silkscreen
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(79.6500 mm, 232.0500 mm): Reference field of J8
-    @(78.5000 mm, 233.0000 mm): PTH pad 1 [RUN] of SW1
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(48.3625 mm, 239.4000 mm): Reference field of C3
-    @(47.9125 mm, 239.5000 mm): Pad 1 [5V_SW] of R5 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(38.6375 mm, 233.3000 mm): Reference field of R1
-    @(38.4125 mm, 233.2625 mm): Pad 2 [Net-(Q1-G)] of R2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(46.1375 mm, 239.3000 mm): Reference field of R3
-    @(46.0875 mm, 239.5000 mm): Pad 2 [V5SW_SENSE] of R5 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(49.4125 mm, 239.5000 mm): Reference field of R5
-    @(50.3625 mm, 239.4000 mm): Pad 2 [5V_SW] of C3 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(57.0000 mm, 227.1520 mm): Reference field of TP7
-    @(56.0000 mm, 226.5000 mm): Pad 2 [AIR_OUT] of R20 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(57.0000 mm, 227.1520 mm): Reference field of TP7
-    @(57.6500 mm, 226.5000 mm): Pad 1 [Net-(A2-GPIO26_ADC0)] of R20 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(38.9768 mm, 242.0000 mm): Reference field of H1
-    @(40.0000 mm, 243.0000 mm): PTH pad 1 [VBUS] of TP4
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(35.8000 mm, 208.0000 mm): Reference field of U4
-    @(36.3167 mm, 209.2650 mm): NPTH pad of A2
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(376.9270 mm, 114.9900 mm): Reference field of U35
-    @(377.4000 mm, 115.0000 mm): Pad 1 [Net-(U35-DOUT)] of TP1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(341.7700 mm, 199.4000 mm): Reference field of C11
-    @(343.2000 mm, 200.1750 mm): Pad 1 [+3V3] of C11 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(341.7700 mm, 199.4000 mm): Reference field of C11
-    @(343.2000 mm, 198.6250 mm): Pad 2 [GND] of C11 on F.Cu
 
-** Found 40 unconnected pads **
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(50.9368 mm, 221.3800 mm): Pad 33 [GND] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(76.3367 mm, 202.0000 mm): Pad 18 [GND] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(76.3367 mm, 202.0000 mm): Pad 18 [GND] of A2 on B.Cu
-    @(77.5750 mm, 198.7500 mm): Pad 2 [GND] of R19 on F.Cu
+** Found 1 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
     @(29.5000 mm, 109.5000 mm): Zone 'GND_F_LED' [GND] on F.Cu, priority 2
     @(124.6270 mm, 114.9900 mm): Pad 4 [GND] of U12 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(46.4368 mm, 224.5000 mm): Track [+3V3] on B.Cu, length 37.5632 mm
-    @(34.0000 mm, 235.8000 mm): PTH pad 1 [+3V3] of J2
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(102.5000 mm, 208.0000 mm): Track [+3V3] on F.Cu, length 3.1820 mm
-    @(110.4200 mm, 209.5000 mm): PTH pad 5 [+3V3] of J7
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(165.5400 mm, 198.0000 mm): Track [+3V3] on F.Cu, length 2.8284 mm
-    @(165.7550 mm, 201.0000 mm): Pad 2 [+3V3] of R13 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(169.7550 mm, 201.0000 mm): Pad 2 [+3V3] of R16 on F.Cu
-    @(165.7550 mm, 201.0000 mm): Pad 2 [+3V3] of R13 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(384.5000 mm, 230.3000 mm): PTH pad 3 [+3V3] of J1
-    @(342.0250 mm, 200.1750 mm): Track [+3V3] on F.Cu, length 1.1750 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(58.5568 mm, 221.3800 mm): Pad 30 [RUN] of A2 on B.Cu
-    @(75.5000 mm, 232.5500 mm): Pad 1 [RUN] of C44 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(75.5000 mm, 232.5500 mm): Pad 1 [RUN] of C44 on F.Cu
-    @(78.5000 mm, 233.0000 mm): PTH pad 1 [RUN] of SW1
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(78.5000 mm, 233.0000 mm): PTH pad 1 [RUN] of SW1
-    @(85.0000 mm, 233.0000 mm): PTH pad 1 [RUN] of SW1
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(80.9000 mm, 228.5000 mm): PTH pad 2 [TEST] of J8
-    @(81.4167 mm, 221.3800 mm): Pad 21 [TEST] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(78.4000 mm, 228.5000 mm): PTH pad 3 [SERVICE] of J8
-    @(78.8768 mm, 221.3800 mm): Pad 22 [SERVICE] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(73.7968 mm, 221.3800 mm): Pad 24 [START] of A2 on B.Cu
-    @(75.9000 mm, 228.5000 mm): PTH pad 4 [START] of J8
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(33.1568 mm, 221.3800 mm): Pad 40 [VBUS] of A2 on B.Cu
-    @(41.2000 mm, 237.2000 mm): Track [VBUS] on F.Cu, length 2.5500 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(66.1767 mm, 202.0000 mm): Pad 14 [IR_SEL0] of A2 on B.Cu
-    @(34.0000 mm, 231.8000 mm): PTH pad 3 [IR_SEL0] of J2
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(384.5000 mm, 227.8000 mm): PTH pad 4 [IR_SEL0] of J1
-    @(66.1767 mm, 202.0000 mm): Pad 14 [IR_SEL0] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(68.7168 mm, 202.0000 mm): Pad 15 [IR_SEL1] of A2 on B.Cu
-    @(34.0000 mm, 229.8000 mm): PTH pad 4 [IR_SEL1] of J2
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(384.5000 mm, 225.3000 mm): PTH pad 5 [IR_SEL1] of J1
-    @(68.7168 mm, 202.0000 mm): Pad 15 [IR_SEL1] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(71.2567 mm, 202.0000 mm): Pad 16 [IR_SEL2] of A2 on B.Cu
-    @(34.0000 mm, 227.8000 mm): PTH pad 5 [IR_SEL2] of J2
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(384.5000 mm, 222.8000 mm): PTH pad 6 [IR_SEL2] of J1
-    @(71.2567 mm, 202.0000 mm): Pad 16 [IR_SEL2] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(73.8000 mm, 198.6000 mm): PTH pad 1 [IR_EN] of TP8
-    @(73.7968 mm, 202.0000 mm): Pad 17 [IR_EN] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(75.9250 mm, 198.7500 mm): Pad 1 [IR_EN] of R19 on F.Cu
-    @(73.8000 mm, 198.6000 mm): PTH pad 1 [IR_EN] of TP8
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(384.5000 mm, 220.3000 mm): PTH pad 7 [IR_EN] of J1
-    @(75.9250 mm, 198.7500 mm): Pad 1 [IR_EN] of R19 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(40.7767 mm, 202.0000 mm): Pad 4 [I2C1_SDA] of A2 on B.Cu
-    @(167.5800 mm, 201.0000 mm): Pad 1 [I2C1_SDA] of R13 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(167.5800 mm, 201.0000 mm): Pad 1 [I2C1_SDA] of R13 on F.Cu
-    @(168.0800 mm, 198.0000 mm): PTH pad 3 [I2C1_SDA] of J3
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(170.6200 mm, 198.0000 mm): PTH pad 4 [I2C1_SCL] of J3
-    @(43.3167 mm, 202.0000 mm): Pad 5 [I2C1_SCL] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(171.5800 mm, 201.0000 mm): Pad 1 [I2C1_SCL] of R16 on F.Cu
-    @(170.6200 mm, 198.0000 mm): PTH pad 4 [I2C1_SCL] of J3
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(70.7900 mm, 226.5000 mm): PTH pad 1 [DBG0] of J9
-    @(71.2567 mm, 221.3800 mm): Pad 25 [DBG0] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(68.2500 mm, 226.5000 mm): PTH pad 2 [DBG1] of J9
-    @(68.7168 mm, 221.3800 mm): Pad 26 [DBG1] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(65.7100 mm, 226.5000 mm): PTH pad 3 [DBG2] of J9
-    @(66.1767 mm, 221.3800 mm): Pad 27 [DBG2] of A2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(34.0000 mm, 225.8000 mm): PTH pad 6 [AIR_OUT] of J2
-    @(54.3000 mm, 226.8500 mm): Pad 1 [AIR_OUT] of C45 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(56.0000 mm, 226.5000 mm): Pad 2 [AIR_OUT] of R20 on F.Cu
-    @(54.3000 mm, 226.8500 mm): Pad 1 [AIR_OUT] of C45 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(57.0000 mm, 228.8000 mm): PTH pad 1 [AIR_OUT] of TP7
-    @(56.0000 mm, 226.5000 mm): Pad 2 [AIR_OUT] of R20 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(78.8768 mm, 202.0000 mm): Pad 19 [LED_5V_EN] of A2 on B.Cu
-    @(44.7000 mm, 230.8000 mm): Track [LED_5V_EN] on F.Cu, length 0.1768 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(56.0168 mm, 221.3800 mm): Pad 31 [Net-(A2-GPIO26_ADC0)] of A2 on B.Cu
-    @(57.6500 mm, 226.5000 mm): Pad 1 [Net-(A2-GPIO26_ADC0)] of R20 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(61.0968 mm, 202.0000 mm): Pad 12 [SPARE_GP9] of A2 on B.Cu
-    @(118.0400 mm, 209.5000 mm): PTH pad 2 [SPARE_GP9] of J7
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(61.0968 mm, 221.3800 mm): Pad 29 [SPARE_GP22] of A2 on B.Cu
-    @(115.5000 mm, 209.5000 mm): PTH pad 3 [SPARE_GP22] of J7
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(48.3967 mm, 221.3800 mm): Pad 34 [SPARE_GP28] of A2 on B.Cu
-    @(112.9600 mm, 209.5000 mm): PTH pad 4 [SPARE_GP28] of J7
 
 ** Found 0 Footprint errors **
 
