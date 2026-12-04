@@ -1118,16 +1118,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 33.02) (xy 63.5 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "023b6dc2-2135-41d8-ac8c-a68c59488e65")
-	)
-	(wire
-		(pts
 			(xy 68.58 66.04) (xy 68.58 68.58)
 		)
 		(stroke
@@ -1148,13 +1138,13 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 38.1) (xy 76.2 38.1)
+			(xy 73.66 38.1) (xy 73.66 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "17718110-6258-467c-a583-09e28f0b2927")
+		(uuid "193b6fcc-f1a7-4ea5-9f87-fb4d02f22217")
 	)
 	(wire
 		(pts
@@ -1218,13 +1208,23 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 35.56) (xy 73.66 35.56)
+			(xy 76.2 38.1) (xy 73.66 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6ead8042-4f5a-4b9c-94d6-a449c44018cc")
+		(uuid "6eebb28b-ba3b-4ef8-9a97-12bdff7f920a")
+	)
+	(wire
+		(pts
+			(xy 63.5 35.56) (xy 76.2 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "708d2eb6-9e61-4a2f-9fed-663ce1998a1f")
 	)
 	(wire
 		(pts
@@ -1238,16 +1238,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 35.56) (xy 73.66 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "853abe93-200e-40d4-b11d-7f692d3bf8a8")
-	)
-	(wire
-		(pts
 			(xy 73.66 71.12) (xy 76.2 71.12)
 		)
 		(stroke
@@ -1255,6 +1245,16 @@
 			(type default)
 		)
 		(uuid "86f3510a-7024-4495-9ef6-96b0cebae27f")
+	)
+	(wire
+		(pts
+			(xy 63.5 33.02) (xy 63.5 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f642dda-434a-4237-b922-792b2f16384b")
 	)
 	(wire
 		(pts
@@ -2045,6 +2045,7 @@
 	(symbol
 		(lib_id "luminas:5V_SW")
 		(at 63.5 33.02 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2052,7 +2053,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e3c8a77c-f995-4d66-a953-ac1008404caa")
 		(property "Reference" "#PWR036"
 			(at 63.5 36.83 0)
