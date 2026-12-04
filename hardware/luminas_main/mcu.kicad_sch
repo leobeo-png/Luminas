@@ -1897,6 +1897,14 @@
 		(uuid "9566a3e4-3759-4301-8d00-bfe1a5cb9c4b")
 	)
 	(no_connect
+		(at 123.19 80.01)
+		(uuid "b01ef3f1-98bd-43d6-9de1-d8f7488996f4")
+	)
+	(no_connect
+		(at 123.19 77.47)
+		(uuid "d8f3867a-a3d0-438a-8858-5fc62f86f3c9")
+	)
+	(no_connect
 		(at 123.19 67.31)
 		(uuid "f235d03f-43e7-49c5-9215-155a42633025")
 	)
@@ -2105,30 +2113,6 @@
 		(uuid "3256bcb3-b267-474d-84b9-7bfe589b9840")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 109.5006 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "I2C1_SDA"
-		(shape input)
-		(at 123.19 77.47 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "40f59e6e-b619-4130-b748-41eb6cc60326")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.3753 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2665,30 +2649,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "I2C1_SCL"
-		(shape input)
-		(at 123.19 80.01 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "efe37162-c5f3-4c2b-b135-efc4613e6d58")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.4358 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
