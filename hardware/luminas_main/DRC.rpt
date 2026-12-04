@@ -1,85 +1,10 @@
 ** Drc report for luminas_main.kicad_pcb **
-** Created on 2026-12-04T19:22:15 **
-** Report includes: Errors, Warnings **
+** Created on 2026-12-04T19:37:29 **
+** Report includes: Warnings **
 
-** Found 19 DRC violations **
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(100.9250 mm, 205.7000 mm): Pad 2 [GND] of C7 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(38.2368 mm, 221.3800 mm): Pad 38 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer In1.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(30.0000 mm, 110.0000 mm): Zone 'GND' [GND] on In1.Cu, priority 0
-    @(36.7500 mm, 227.7210 mm): PTH pad 2 [GND] of J2
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(96.8000 mm, 196.7500 mm): Pad 2 [GND] of R10 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(50.9368 mm, 221.3800 mm): Pad 33 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(63.6367 mm, 221.3800 mm): Pad 28 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(76.3367 mm, 221.3800 mm): Pad 23 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(233.4000 mm, 206.2500 mm): Pad 2 [GND] of C8 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(339.2250 mm, 206.0000 mm): Pad 2 [GND] of C10 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(63.6367 mm, 202.0000 mm): Pad 13 [GND] of A2 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(45.9200 mm, 198.0000 mm): PTH pad 1 [GND] of J6
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(33.3000 mm, 205.7750 mm): Pad 2 [GND] of C12 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 194.1500 mm): Zone 'GND_F_PARTS' [GND] on F.Cu, priority 3
-    @(36.7500 mm, 227.7210 mm): PTH pad 2 [GND] of J2
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(29.5000 mm, 196.5000 mm): Zone 'GND_B_PARTS' [GND] on B.Cu, priority 4
-    @(36.7500 mm, 227.7210 mm): PTH pad 2 [GND] of J2
-[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
-    Local override; warning
-    @(101.7000 mm, 205.7000 mm): Footprint C7
-[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'
-    Local override; warning
-    @(335.6000 mm, 199.2000 mm): Footprint R12
-[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
-    Local override; warning
-    @(236.5000 mm, 199.4750 mm): Footprint C9
-[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
-    Local override; warning
-    @(343.2000 mm, 199.4000 mm): Footprint C11
-[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'
-    Local override; warning
-    @(229.5000 mm, 199.1750 mm): Footprint R11
+** Found 0 DRC violations **
 
-** Found 1 unconnected pads **
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(29.5000 mm, 109.5000 mm): Zone 'GND_F_LED' [GND] on F.Cu, priority 2
-    @(124.6270 mm, 114.9900 mm): Pad 4 [GND] of U12 on F.Cu
+** Found 0 unconnected pads **
 
 ** Found 0 Footprint errors **
 
