@@ -10639,7 +10639,7 @@
 		(uuid "9fafb710-5627-4550-bb7e-11b438a81654")
 	)
 	(gr_text "5V"
-		(at 55 109.5 0)
+		(at 55 111 0)
 		(layer "F.SilkS")
 		(uuid "85ab8d96-cf60-4099-b3d7-6d3902823745")
 		(effects
@@ -10812,7 +10812,7 @@
 		(uuid "0b484124-4e9a-446f-b9bd-c43ce5645497")
 	)
 	(via
-		(at 49.75 113)
+		(at 50 112)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
