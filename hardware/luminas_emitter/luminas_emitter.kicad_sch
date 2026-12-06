@@ -2515,6 +2515,12 @@
 		(uuid "c184c002-7e2d-46a3-af73-b54cbadb2816")
 	)
 	(junction
+		(at 74.93 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc491d2c-3c64-4f1a-ae1f-140a3ae78eb7")
+	)
+	(junction
 		(at 190.5 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2766,6 +2772,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 69.85) (xy 74.93 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f3d8a72-a114-4564-8145-0cb6c6c0eb2f")
+	)
+	(wire
+		(pts
 			(xy 118.11 55.88) (xy 118.11 58.42)
 		)
 		(stroke
@@ -3006,6 +3022,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 59.69) (xy 74.93 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74f383f9-b515-4942-a715-26c4cec2fe37")
+	)
+	(wire
+		(pts
 			(xy 251.46 31.75) (xy 251.46 33.02)
 		)
 		(stroke
@@ -3143,6 +3169,16 @@
 			(type default)
 		)
 		(uuid "895cead4-f74c-483a-8036-c29d11583080")
+	)
+	(wire
+		(pts
+			(xy 74.93 59.69) (xy 82.55 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90694a54-d7c2-4cdb-bb62-30cf0b90f8e4")
 	)
 	(wire
 		(pts
@@ -3376,7 +3412,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 59.69) (xy 82.55 59.69)
+			(xy 69.85 59.69) (xy 74.93 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3726,7 +3762,7 @@
 	)
 	(global_label "IR_EN"
 		(shape input)
-		(at 73.66 59.69 180)
+		(at 69.85 59.69 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3736,7 +3772,7 @@
 		)
 		(uuid "b64ecc7e-5dfd-4798-aa00-7b31842a2d1d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.3529 59.69 0)
+			(at 61.5429 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5126,6 +5162,98 @@
 			(project "luminas_emitter"
 				(path "/e3c19a58-2faa-43d4-a83e-65d4f7f16a47"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 74.93 66.04 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54bd2c70-d0bb-44ba-bdf5-ae7030189465")
+		(property "Reference" "R19"
+			(at 68.834 65.024 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 68.834 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 76.708 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 74.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25803"
+			(at 74.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3d19137a-c00f-4301-a2fd-27c7d00f7304")
+		)
+		(pin "1"
+			(uuid "8cc21929-b2d6-4841-a2ca-e14d827a787b")
+		)
+		(instances
+			(project "luminas_emitter"
+				(path "/e3c19a58-2faa-43d4-a83e-65d4f7f16a47"
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -8021,6 +8149,84 @@
 			(project "luminas_emitter"
 				(path "/e3c19a58-2faa-43d4-a83e-65d4f7f16a47"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd5c8201-0de9-40e9-8dec-372ddd8c35c1")
+		(property "Reference" "#PWR026"
+			(at 74.93 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b342b303-f586-4792-94f4-0302d875f5b2")
+		)
+		(instances
+			(project "luminas_emitter"
+				(path "/e3c19a58-2faa-43d4-a83e-65d4f7f16a47"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
