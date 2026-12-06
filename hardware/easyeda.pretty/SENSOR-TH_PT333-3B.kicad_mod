@@ -1,31 +1,203 @@
-(module easyeda2kicad:SENSOR-TH_PT333-3B (layer F.Cu) (tedit 5DC5F6A4)
+(footprint "SENSOR-TH_PT333-3B"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
 	(descr "PT333-3B L 5mm")
+	(property "Reference" "REF**"
+		(at 0 -4.001 0)
+		(layer "F.SilkS")
+		(uuid "418b6b92-9462-49f6-a1f8-d9788e9987c3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SENSOR-TH_PT333-3B"
+		(at 0 4.001 0)
+		(layer "F.Fab")
+		(uuid "c4eb7e2b-2d55-4c15-a486-163db3a8202e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b443fec3-1f45-46fd-8808-5b4db01a0be7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "003a369b-d014-497d-bca4-cebd41a56038")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C5134"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e3d233bb-590e-4627-ae54-f0f1f6986714")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
 	(attr through_hole)
-	(fp_text reference REF** (at 0.000 -4.001) (layer F.SilkS)
-		(effects (font (size 1 1) (thickness 0.15)))
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 2.59 -1.49)
+		(end 2.59 1.68)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf5002ac-d9d0-487d-b367-2fb547a16f90")
 	)
-	(fp_text value SENSOR-TH_PT333-3B (at 0.000 4.001) (layer F.Fab)
-		(effects (font (size 1 1) (thickness 0.15)))
+	(fp_arc
+		(start 2.59 1.68)
+		(mid -2.946603 0.081584)
+		(end 2.598891 -1.485708)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cdbfa400-b63e-4dcd-8854-cf844535db0f")
 	)
-	(fp_text user %R (at 0 0) (layer F.Fab)
-		(effects (font (size 1 1) (thickness 0.15)))
+	(fp_circle
+		(center -2.34 2.52)
+		(end -2.31 2.52)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "606ea6cc-d6e9-4b61-b66b-74bffccc50bd")
 	)
-	(property "LCSC Part" "C5134")
-	(fp_line (start 2.59 -1.49) (end 2.59 1.68) (layer F.SilkS) (width 0.25))
-	(fp_line (start 2.59 -1.49) (end 2.59 1.68) (layer Cmts.User) (width 0.25))
-	(pad 1 thru_hole rect (at -1.25 0.00 0.00) (size 1.524 1.524) (layers *.Cu *.Mask)(drill 0.9144))
-	(pad 2 thru_hole circle (at 1.25 -0.00 0.00) (size 1.524 1.524) (layers *.Cu *.Mask)(drill 0.9144))
-	(fp_circle (center -2.34 2.52) (end -2.31 2.52) (layer F.SilkS) (width 0.06))
-	(fp_circle (center -1.25 0.00) (end -1.07 0.00) (layer F.Fab) (width 0.36))
-	(fp_circle (center 1.25 -0.00) (end 1.43 -0.00) (layer F.Fab) (width 0.36))
-	(fp_arc (start 0.05 0.09) (end 2.59 1.68) (angle 296.23) (layer F.SilkS) (width 0.25))
-	(fp_arc (start 0.05 0.09) (end 2.59 1.68) (angle 296.23) (layer Cmts.User) (width 0.25))
-	(fp_line (start -3.08 0.00) (end 3.08 0.00) (layer F.CrtYd) (width 0.05))
-	(fp_line (start 3.08 0.00) (end -3.08 0.00) (layer F.CrtYd) (width 0.05))
-	(fp_poly (pts (xy -1.250010 1.125017) (xy -0.249936 1.125017) (xy -0.249936 1.375105) (xy -0.999973 1.375105) (xy -0.999973 1.624965) (xy -0.249936 1.624965) (xy -0.249936 1.875053) (xy -0.999973 1.875053) (xy -0.999973 2.124913) (xy -0.249936 2.124913) (xy -0.249936 2.375002) (xy -1.250010 2.375002) (xy -1.250010 1.125017)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
+	(fp_poly
+		(pts
+			(xy -1.25001 1.125017) (xy -0.249936 1.125017) (xy -0.249936 1.375105) (xy -0.999973 1.375105) (xy -0.999973 1.624965)
+			(xy -0.249936 1.624965) (xy -0.249936 1.875053) (xy -0.999973 1.875053) (xy -0.999973 2.124913) (xy -0.249936 2.124913)
+			(xy -0.249936 2.375002) (xy -1.25001 2.375002) (xy -1.25001 1.125017)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "bff455da-91f2-4d5d-b562-b8cc80b3883e")
+	)
+	(fp_line
+		(start 2.59 -1.49)
+		(end 2.59 1.68)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "d80f5796-ea29-4d5e-8d49-4a0e3170df7f")
+	)
+	(fp_arc
+		(start 2.59 1.68)
+		(mid -2.946603 0.081584)
+		(end 2.598891 -1.485708)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "f3bdf9aa-bd13-4338-be72-c37a1058306a")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.2 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ca5ed33e-4006-417f-9b75-9793ea44142e")
+	)
+	(fp_circle
+		(center -1.25 0)
+		(end -1.07 0)
+		(stroke
+			(width 0.36)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "aad424cc-eaba-4c3e-bd54-95eaad403df8")
+	)
+	(fp_circle
+		(center 1.25 0)
+		(end 1.43 0)
+		(stroke
+			(width 0.36)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "37177148-be2a-4d09-ac1b-217178b39cd5")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "fc4cf377-91aa-42ce-aefd-c77d4e582c1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -1.25 0)
+		(size 1.524 1.524)
+		(drill 0.9144)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "51e50e5e-672a-4f89-b48f-417c396613f3")
+	)
+	(pad "2" thru_hole circle
+		(at 1.25 0)
+		(size 1.524 1.524)
+		(drill 0.9144)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "86d1730a-bbc3-4d4e-852e-f2722beacd55")
+	)
+	(embedded_fonts no)
 	(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/SENSOR-TH_BD5.9-H8.6-P2.54.wrl"
-		(offset (xyz 0.000 0.000 0.000))
-		(scale (xyz 1 1 1))
-		(rotate (xyz 0 0 0))
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
 )

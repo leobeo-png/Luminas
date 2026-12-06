@@ -5,6 +5,129 @@
 	(uuid "14a528c2-ab6a-4449-b44c-9132daa1d112")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
@@ -1745,13 +1868,19 @@
 		(at 74.93 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5bd625c3-e306-4082-9685-777367500ccb")
+		(uuid "5a1a7127-8372-4bad-ab36-6cc0445c3089")
 	)
 	(junction
 		(at 41.91 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60bb7ec8-69d3-456b-824a-5c330c1b7189")
+	)
+	(junction
+		(at 73.66 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ddc8778-7ebe-4d39-8f80-7efcc915d806")
 	)
 	(junction
 		(at 257.81 43.18)
@@ -1766,6 +1895,12 @@
 		(uuid "7744f112-60cd-4dde-a3d9-e3e26f6d088b")
 	)
 	(junction
+		(at 74.93 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8da31b98-6f6b-4512-a1c0-884ff111c08f")
+	)
+	(junction
 		(at 74.93 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1776,6 +1911,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec3938d6-60ef-4bd2-beaa-47812446a4d2")
+	)
+	(junction
+		(at 54.61 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f743111d-2173-4b13-a346-ebfaa2e2431f")
 	)
 	(wire
 		(pts
@@ -1796,16 +1937,6 @@
 			(type default)
 		)
 		(uuid "08a564cc-e06e-43a8-b8bf-8556262712be")
-	)
-	(wire
-		(pts
-			(xy 74.93 57.15) (xy 74.93 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0962d12d-3b41-4b9e-904f-6cd6e59666ab")
 	)
 	(wire
 		(pts
@@ -1856,6 +1987,16 @@
 			(type default)
 		)
 		(uuid "22613ff8-0636-467b-95cb-aa3975633615")
+	)
+	(wire
+		(pts
+			(xy 74.93 63.5) (xy 68.58 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25d269d1-768f-46ea-8def-9fbb17c5f481")
 	)
 	(wire
 		(pts
@@ -1929,6 +2070,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 63.5) (xy 68.58 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c8f4ce7-ff61-43bc-b54a-95a8192266c6")
+	)
+	(wire
+		(pts
 			(xy 257.81 43.18) (xy 266.7 43.18)
 		)
 		(stroke
@@ -1966,6 +2117,16 @@
 			(type default)
 		)
 		(uuid "51cd3c5d-fce9-4db4-87fb-37896e3321c8")
+	)
+	(wire
+		(pts
+			(xy 74.93 57.15) (xy 74.93 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5571dc52-6a96-461c-a1bf-0275d7580eb7")
 	)
 	(wire
 		(pts
@@ -2029,6 +2190,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 44.45) (xy 78.74 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73ec102d-c719-45b5-abc9-af35bd907b8c")
+	)
+	(wire
+		(pts
 			(xy 180.34 54.61) (xy 180.34 59.69)
 		)
 		(stroke
@@ -2069,7 +2240,17 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 44.45) (xy 78.74 44.45)
+			(xy 54.61 27.94) (xy 54.61 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "829468e0-62f3-4e8c-94f2-acdb78cbf827")
+	)
+	(wire
+		(pts
+			(xy 72.39 44.45) (xy 73.66 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2179,7 +2360,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 25.4) (xy 54.61 31.75)
+			(xy 54.61 25.4) (xy 54.61 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2226,6 +2407,16 @@
 			(type default)
 		)
 		(uuid "d211debe-8565-40d9-bd29-98c93642c91c")
+	)
+	(wire
+		(pts
+			(xy 74.93 63.5) (xy 74.93 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3aca076-1921-4b3e-8af7-5512552ce507")
 	)
 	(wire
 		(pts
@@ -3932,6 +4123,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 54.61 27.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c23b7dc-8947-4a5d-a208-97d85c753943")
+		(property "Reference" "TP3"
+			(at 59.944 25.654 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 59.944 27.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 54.61 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 54.61 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4600f656-cb9f-48ab-8166-f325da4d1c31")
+		)
+		(instances
+			(project "luminas_receiver"
+				(path "/14a528c2-ab6a-4449-b44c-9132daa1d112"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EasyEDA:PT333-3B_C5134")
 		(at 149.86 35.56 0)
 		(unit 1)
@@ -4211,6 +4480,84 @@
 			(project "luminas_receiver"
 				(path "/14a528c2-ab6a-4449-b44c-9132daa1d112"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 68.58 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6b2a4f80-e57e-42e0-a078-9ca05a15d659")
+		(property "Reference" "TP2"
+			(at 66.294 56.896 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 58.166 58.674 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 73.66 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 68.58 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1774eaeb-0f0d-4202-98ff-60f12aab14f6")
+		)
+		(instances
+			(project "luminas_receiver"
+				(path "/14a528c2-ab6a-4449-b44c-9132daa1d112"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -4567,7 +4914,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 60.96 0)
+		(at 74.93 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4578,7 +4925,7 @@
 		(fields_autoplaced yes)
 		(uuid "745da0db-5ccf-4bad-97ee-a9ba7d05db68")
 		(property "Reference" "#PWR015"
-			(at 74.93 67.31 0)
+			(at 74.93 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4589,7 +4936,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 66.04 0)
+			(at 74.93 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4599,7 +4946,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 60.96 0)
+			(at 74.93 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4610,7 +4957,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 60.96 0)
+			(at 74.93 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4621,7 +4968,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 60.96 0)
+			(at 74.93 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4907,6 +5254,84 @@
 			(project "luminas_receiver"
 				(path "/14a528c2-ab6a-4449-b44c-9132daa1d112"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 73.66 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8de5d9b4-cbf8-4a5f-a2c9-fcee99d7039b")
+		(property "Reference" "TP1"
+			(at 71.374 39.116 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 63.246 40.894 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 78.74 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 73.66 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6211652b-92dc-4a72-b8a3-748e78d7458d")
+		)
+		(instances
+			(project "luminas_receiver"
+				(path "/14a528c2-ab6a-4449-b44c-9132daa1d112"
+					(reference "TP1")
 					(unit 1)
 				)
 			)

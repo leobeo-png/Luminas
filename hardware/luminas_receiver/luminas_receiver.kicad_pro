@@ -549,7 +549,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
     "bom_export_filename": "..\\bom\\luminas_receiver.csv",
     "bom_fmt_presets": [],
@@ -693,7 +693,7 @@
         "uuid": "14a528c2-ab6a-4449-b44c-9132daa1d112"
       }
     ],
-    "used_designators": "H1-2",
+    "used_designators": "H1-2,TP1-3,#FLG1-2,R1-6,J1,#PWR1-17,C1,Q1-6,U1",
     "variants": []
   },
   "sheets": [
