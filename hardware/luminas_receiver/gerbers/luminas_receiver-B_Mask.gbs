@@ -1,0 +1,105 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*%
+%TF.CreationDate,2026-12-06T21:43:10+01:00*%
+%TF.ProjectId,luminas_receiver,6c756d69-6e61-4735-9f72-656365697665,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.3) date 2026-12-06 21:43:10*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+%ADD10C,1.500000*%
+%ADD11C,3.200000*%
+%ADD12R,1.524000X1.524000*%
+%ADD13C,1.524000*%
+%ADD14RoundRect,0.250000X-0.625000X0.350000X-0.625000X-0.350000X0.625000X-0.350000X0.625000X0.350000X0*%
+%ADD15O,1.750000X1.200000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,TP2*%
+X52000000Y-102500000D03*
+%TD*%
+D11*
+%TO.C,H1*%
+X114000000Y-111000000D03*
+%TD*%
+D12*
+%TO.C,Q5*%
+X202750000Y-111000000D03*
+D13*
+X205250000Y-111000000D03*
+%TD*%
+D12*
+%TO.C,Q3*%
+X130750000Y-111000000D03*
+D13*
+X133250000Y-111000000D03*
+%TD*%
+D12*
+%TO.C,Q1*%
+X58750000Y-111000000D03*
+D13*
+X61250000Y-111000000D03*
+%TD*%
+D14*
+%TO.C,J1*%
+X44000000Y-106000000D03*
+D15*
+X44000000Y-108000000D03*
+X44000000Y-110000000D03*
+X44000000Y-112000000D03*
+X44000000Y-114000000D03*
+X44000000Y-116000000D03*
+%TD*%
+D10*
+%TO.C,TP1*%
+X53750000Y-106000000D03*
+%TD*%
+D12*
+%TO.C,Q4*%
+X166750000Y-111000000D03*
+D13*
+X169250000Y-111000000D03*
+%TD*%
+D12*
+%TO.C,Q2*%
+X94750000Y-111000000D03*
+D13*
+X97250000Y-111000000D03*
+%TD*%
+D12*
+%TO.C,Q6*%
+X238750000Y-111000000D03*
+D13*
+X241250000Y-111000000D03*
+%TD*%
+D11*
+%TO.C,H2*%
+X186000000Y-111000000D03*
+%TD*%
+D10*
+%TO.C,TP3*%
+X50000000Y-109500000D03*
+%TD*%
+M02*
