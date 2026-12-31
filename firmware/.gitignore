@@ -5,3 +5,10 @@ build/
 !.vscode/settings.json
 !.vscode/extensions.json
 !.vscode/c_cpp_properties.json
+
+# Test builds
+firmware/test/
+  blink/	.c, CMakeLists.txt, pico_sdk_import.cmake, .vscode/*
+  I2C_Scan/     .c, CMakeLists.txt, pico_sdk_import.cmake, .vscode/*
+  mpr121_touch_test/   .c, CMakeLists.txt, pico_sdk_import.cmake, .vscode/*
+  led_test_ws281b/     .c, ws2812b.pio, CMakeLists.txt, pico_sdk_import.cmake, .vscode/*
