@@ -56,7 +56,7 @@ pico_enable_stdio_usb(luminas 0)
 
 target_link_libraries(luminas
         pico_stdlib pico_multicore pico_unique_id pico_bootrom
-        hardware_i2c hardware_pio hardware_dma hardware_adc hardware_clocks
+        hardware_i2c hardware_pio hardware_dma hardware_adc hardware_clocks hardware_watchdog
         tinyusb_device)
 
 # For tusb_config.h, which TinyUSB includes

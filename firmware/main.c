@@ -13,6 +13,7 @@
 #include <string.h>
 
 #include "hardware/adc.h"
+#include "hardware/watchdog.h"
 #include "pico/bootrom.h"
 #include "pico/multicore.h"
 #include "pico/stdlib.h"
@@ -28,6 +29,7 @@
 #define LED_PERIOD_US   8000u       /* 125 frames/s (SR-P-07: >= 60)      */
 #define MIN_5V_MV       4300u       /* below this the LEDs are switched off */
 #define START_PCT       30u         /* brightness after power-up          */
+#define WATCHDOG_MS     500
 
 static const leds_config_t LED_CFG =
 {
@@ -254,12 +256,25 @@ static void handle_key(void)
         case '+': brightness = (uint8_t)(brightness < 90u ? brightness + 10u : 100u); break;
         case '-': brightness = (uint8_t)(brightness > 20u ? brightness - 10u : 10u);  break;
         case 't': log_touch = !log_touch; break;
-        case 'b': reset_usb_boot(0, 0); break;
+        case 'b': watchdog_disable(); reset_usb_boot(0, 0); break;
         case 'd': print_deltas(); break;
         default: break;
     }
     leds_set_brightness_pct(brightness);
 }
+
+static void watchdog_feed(void)
+{
+    static uint32_t last_scans;
+    uint32_t scans = shared_scans;
+
+    if (scans != last_scans)
+    {
+        last_scans = scans;
+        watchdog_update();
+    }
+}
+
 
 /* ---- Main ----------------------------------------------------------------- */
 
@@ -278,6 +293,7 @@ int main(void)
     tud_init(0);
     multicore_launch_core1(core1_main);
 
+    watchdog_enable(WATCHDOG_MS, true);
     uint32_t logged = 0;
     while (true)
     {
@@ -297,5 +313,6 @@ int main(void)
         }
         status_update(now);
         handle_key();
+        watchdog_feed();
     }
 }
