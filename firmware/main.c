@@ -230,6 +230,19 @@ static void status_update(uint32_t now)
 
 static bool log_touch = true;
 
+
+// testing
+static void print_deltas(void) {
+    for (uint32_t col = 0; col < 16; col++) {
+        uint32_t top = col * 2u;
+        uint32_t bottom = top + 1u ;
+        cdc_printf("col %2lu  top %4d  bot %4d\r\n", (unsigned long)(col + 1u), touch_zones[top].delta, touch_zones[bottom].delta);
+    }
+}
+
+
+
+
 static void handle_key(void)
 {
     if (!tud_cdc_available())
@@ -242,6 +255,7 @@ static void handle_key(void)
         case '-': brightness = (uint8_t)(brightness > 20u ? brightness - 10u : 10u);  break;
         case 't': log_touch = !log_touch; break;
         case 'b': reset_usb_boot(0, 0); break;
+        case 'd': print_deltas(); break;
         default: break;
     }
     leds_set_brightness_pct(brightness);
