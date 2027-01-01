@@ -201,6 +201,7 @@ uint32_t touch_scan(void)
             if (++offline_scans[c] >= RETRY_SCANS)
             {
                 offline_scans[c] = 0;
+                bus_recover();
                 online[c] = chip_init(c);
             }
             continue;
@@ -210,6 +211,7 @@ uint32_t touch_scan(void)
         {
             touch_errors[c]++;
             online[c] = false;
+            bus_recover();
             continue;
         }
         for (int e = 0; e < N_ELE[c]; e++)
