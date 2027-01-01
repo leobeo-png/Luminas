@@ -24,6 +24,7 @@
 #include "redboard_hid.h"
 #include "touch.h"
 #include "ws2812_pio.h"
+#include "air.h"
 
 #define STATUS_US       1000000u
 #define LED_PERIOD_US   8000u       /* 125 frames/s (SR-P-07: >= 60)      */
@@ -108,7 +109,7 @@ static void send_input_report(uint32_t zone_mask)
     {
         return;
     }
-    redboard_hid_build(&report, zones_to_cells(zone_mask), 0);  /* no air yet */
+    redboard_hid_build(&report, zones_to_cells(zone_mask), (uint8_t)air_mask());  
     if (tud_hid_n_report(REDBOARD_INTERFACE_INPUT, REDBOARD_REPORT_ID_INPUT,
                          (const uint8_t *)&report + 1, sizeof report - 1))
     {
@@ -190,6 +191,7 @@ static void leds_update(uint32_t zone_mask, uint32_t now)
 static uint32_t v5sw_mv(void)
 {
     uint32_t sum = 0;
+    adc_select_input(ADC_CH_V5SW_SENSE);
     for (int i = 0; i < 16; i++)
     {
         sum += adc_read();
@@ -234,7 +236,8 @@ static bool log_touch = true;
 
 
 // testing
-static void print_deltas(void) {
+static void print_deltas(void) 
+{
     for (uint32_t col = 0; col < 16; col++) {
         uint32_t top = col * 2u;
         uint32_t bottom = top + 1u ;
@@ -242,7 +245,13 @@ static void print_deltas(void) {
     }
 }
 
-
+static void print_air(void) 
+{
+    for (uint32_t beam = 0; beam < AIR_N_BEAMS; beam++)
+    {
+        cdc_printf("beam %lu  signal %4d  %s\r\n", (unsigned long)(beam + 1u), air_measure(beam), ((air_mask() >> beam) & 1u) ? "blocked" : "free");
+    }
+}
 
 
 static void handle_key(void)
@@ -258,6 +267,8 @@ static void handle_key(void)
         case 't': log_touch = !log_touch; break;
         case 'b': watchdog_disable(); reset_usb_boot(0, 0); break;
         case 'd': print_deltas(); break;
+        case 'a': print_air(); break;
+        case 'c': air_calibrate(); break;
         default: break;
     }
     leds_set_brightness_pct(brightness);
@@ -290,6 +301,8 @@ int main(void)
     }
 
     leds_start();
+    air_init();
+    air_calibrate();
     tud_init(0);
     multicore_launch_core1(core1_main);
 
@@ -301,6 +314,7 @@ int main(void)
         uint32_t now = time_us_32();
         uint32_t mask = shared_zone_mask;
 
+        air_update(now);
         send_input_report(mask);
         leds_update(mask, now);
         if (mask != logged)

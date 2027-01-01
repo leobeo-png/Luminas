@@ -42,6 +42,7 @@ set(LUM_SRCS
     redboard_hid_leds.c
     lzfx.c
     usb_descriptors.c
+    air.c
 )
 
 add_executable(luminas ${LUM_SRCS})
