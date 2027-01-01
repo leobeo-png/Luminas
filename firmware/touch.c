@@ -104,6 +104,43 @@ static bool reg_read(uint8_t addr, uint8_t reg, uint8_t *buf, size_t len)
     return i2c_read_blocking_until(i2c0, addr, buf, len, false, deadline) == (int)len;
 }
 
+// I2C lines are never driven high. It has to pull low because it is always pulled up by the resitor (2.2k resistor).
+static void line_low(uint pin)      { gpio_set_dir(pin, GPIO_OUT); }
+static void line_release(uint pin)  { gpio_set_dir(pin, GPIO_IN); }
+
+// frees a bus that a chip holds low. returns true if both lines are high
+static bool bus_recover(void)
+{
+    i2c_deinit(i2c0);
+    gpio_init(PIN_I2C_SDA);
+    gpio_init(PIN_I2C_SCL);
+    sleep_us(5);
+
+    for (int i = 0; i < 9 && !gpio_get(PIN_I2C_SDA); i++) // At most 9 pulses; stop as soon as the chip lets go of SDA
+    {
+        line_low(PIN_I2C_SCL);
+        sleep_us(5);
+        line_release(PIN_I2C_SCL);
+        sleep_us(5);
+    }
+
+    // STOP = SDA goes high while SCL is high
+    line_low(PIN_I2C_SCL);
+    sleep_us(5);
+    line_low(PIN_I2C_SDA);
+    sleep_us(5);
+    line_release(PIN_I2C_SCL);
+    sleep_us(5);
+    line_release(PIN_I2C_SDA);
+    sleep_us(5);
+    bool ok = gpio_get(PIN_I2C_SDA) && gpio_get(PIN_I2C_SCL);
+
+    i2c_init(i2c0, I2C_HZ);
+    gpio_set_function(PIN_I2C_SDA, GPIO_FUNC_I2C);
+    gpio_set_function(PIN_I2C_SCL, GPIO_FUNC_I2C);
+    return ok;
+}
+
 static bool chip_init(int c)
 {
     static const uint8_t cfg[][2] =
@@ -146,9 +183,7 @@ static bool chip_init(int c)
 
 void touch_init(void)
 {
-    i2c_init(i2c0, I2C_HZ);
-    gpio_set_function(PIN_I2C_SDA, GPIO_FUNC_I2C);  /* external pull-ups */
-    gpio_set_function(PIN_I2C_SCL, GPIO_FUNC_I2C);
+    bus_recover();
     for (int c = 0; c < TOUCH_N_CHIPS; c++)
     {
         online[c] = chip_init(c);
