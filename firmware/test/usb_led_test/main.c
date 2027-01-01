@@ -14,11 +14,11 @@
 #include "pico/stdlib.h"
 #include "tusb.h"
 
-#include "app/redboard_hid.h"
-#include "board/luminas_pins.h"
-#include "hal/ws2812_pio.h"
+#include "redboard_hid.h"
+#include "pins.h"
+#include "ws2812_pio.h"
 #include "led_selftest.h"
-#include "svc/leds.h"
+#include "leds.h"
 #include "touch_raw.h"
 
 #define STATUS_US       1000000u

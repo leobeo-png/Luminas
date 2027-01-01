@@ -33,16 +33,16 @@ project(usb_touch_test C CXX ASM)
 # Initialise the Raspberry Pi Pico SDK
 pico_sdk_init()
 
-# Shared firmware sources (firmware/src)
-set(LUM_SRC ${CMAKE_CURRENT_LIST_DIR}/../../src)
+# Shared firmware sources (firmware/)
+set(LUM_SRC ${CMAKE_CURRENT_LIST_DIR}/../..)
 
 # Add executable. Default name is the project name, version 0.1
 
 add_executable(usb_touch_test
     main.c
     touch_raw.c
-    ${LUM_SRC}/usb/usb_descriptors.c
-    ${LUM_SRC}/app/redboard_hid.c)
+    ${LUM_SRC}/usb_descriptors.c
+    ${LUM_SRC}/redboard_hid.c)
 
 pico_set_program_name(usb_touch_test "usb_touch_test")
 pico_set_program_version(usb_touch_test "0.1")
@@ -58,12 +58,11 @@ target_link_libraries(usb_touch_test
 
 # Add the standard include files to the build
 target_include_directories(usb_touch_test PRIVATE
-        ${LUM_SRC}          # "app/redboard_hid.h"
-        ${LUM_SRC}/usb      # tusb_config.h, included by TinyUSB
+        ${LUM_SRC}          # redboard_hid.h, tusb_config.h, ...
 )
 
-set_source_files_properties(main.c touch_raw.c ${LUM_SRC}/usb/usb_descriptors.c
-    ${LUM_SRC}/app/redboard_hid.c
+set_source_files_properties(main.c touch_raw.c ${LUM_SRC}/usb_descriptors.c
+    ${LUM_SRC}/redboard_hid.c
     PROPERTIES COMPILE_OPTIONS "-Wall;-Wextra;-Werror")
 
 pico_add_extra_outputs(usb_touch_test)

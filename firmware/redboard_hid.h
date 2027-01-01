@@ -1,43 +1,20 @@
-/**
- * @file    redboard_hid.h
- * @brief   RedBoard-compatible HID reports (RedBoard commit 597e5a3,
- *          chuniio.c): input report build, LED output report parsing.
+/* RedBoard-compatible USB reports (RedBoard commit 597e5a3, chuniio.c).
+ * Pure logic: the TinyUSB callbacks are in main.c.
  *
- * @layer   app (report build/parse is pure and host-tested; the TinyUSB
- *          callbacks live in usb_descriptors.c / main_core0.c)
- * @core    0
- * @depends svc/leds.h (LED data hand-off)
- * @timing  redboard_hid_build(): < 5 us.
- * @errors  Parse returns false on unknown ID or wrong length.
- * @isr     Not ISR-safe.
- * @traces  SR-I-01, SR-I-02, SR-I-03, SR-I-06, SR-I-07, SR-P-03
+ * Input report, interface 0, 9 bytes: ID, u16 buttons, u8 HAT, u32 slider,
+ * u8 vendor. The DLL waits for it with ReadFile (interrupt IN), so it must be
+ * sent all the time. It ignores HAT and vendor.
+ *   - Slider: bit i = cell i, XOR 0x80808080. Cells run from right to left,
+ *     see zones_to_cells() in touch.c.
+ *   - Air bits are NOT in order, see redboard_air_to_buttons().
+ *   - Operator bits stay 0: Test/Service/Coin are on the PC keyboard (D13).
  *
- * Reviewed against RedBoard chuniio.c (8 Nov 2026):
- *   - Input report: 9 bytes packed {id, u16 buttons, u8 HAT, u32 axis,
- *     u8 vendor}. DLL reads it with hid_get_report() -> answer GET_REPORT
- *     on the control pipe (tud_hid_get_report_cb) AND send it on the
- *     interrupt IN endpoint every frame. HAT and vendor are ignored by the
- *     DLL (send 0x08 / 0x00).
- *   - Slider: DLL does axis ^ 0x80808080, bit i -> cell i (segatools cell
- *     order; direction to verify on hardware).
- *   - Air bits are NOT in order: game beam 1 = report bit 3, beams 2..4 =
- *     bits 0..2, beams 5..6 = bits 4..5. Use redboard_air_to_buttons().
- *   - Operator buttons: DLL maps START (0x200) -> segatools TEST and
- *     SERVICE (0x100) or TEST (0x1000) -> segatools SERVICE. No coin over
- *     HID: coin is keyboard-only in this DLL (vk_coin, F3).
- *     Luminas has no operator buttons (D13): bits 0x100/0x200/0x1000 are
- *     always 0; Test/Service/Coin come from the PC keyboard.
- *   - LEDs on interface 1 (game input must be interface 0):
- *       report 4 (output): 48 bytes = brg[0..47]
- *       report 5 (output): 48 bytes = brg[48..92] + 3 padding bytes
- *       report 6 (output): 18 bytes = 6 tower LEDs BRG (Luminas has none:
- *                          accept and ignore)
- *       report 0x0B (feature, 64 bytes incl. ID): [1] = LZFX length,
- *                          [2..] = LZFX data of the 93-byte frame.
- *     DLL quirk: it allows a compressed length up to 63 but sends only 64
- *     bytes incl. ID and length (62 data bytes max). Reject length > 62.
- *   - LZFX decompressor needed in firmware (BSD-2; attribute, SR-C-05).
- */
+ * Light reports, interface 1:
+ *   4     48 bytes = colours 0..47 (blue, red, green per LED)
+ *   5     48 bytes = colours 48..92 + 3 unused bytes
+ *   6     18 bytes = tower LEDs; Luminas has none, accepted and ignored
+ *   0x0B  63 bytes = length + LZFX data of all 93 colour bytes. The DLL
+ *         allows a length of 63 but sends only 62 data bytes: reject > 62. */
 #ifndef REDBOARD_HID_H
 #define REDBOARD_HID_H
 
@@ -80,7 +57,7 @@ typedef struct __attribute__((packed))
     uint8_t  report_id;     /**< REDBOARD_REPORT_ID_INPUT              */
     uint16_t buttons;       /**< air bits 0..5 + TEST/SERVICE/START    */
     uint8_t  hat;           /**< REDBOARD_HAT_NEUTRAL (ignored by DLL) */
-    uint32_t slider;        /**< 32-zone bitmap XOR REDBOARD_SLIDER_XOR*/
+    uint32_t slider;        /**< 32-cell bitmap XOR REDBOARD_SLIDER_XOR*/
     uint8_t  vendor;        /**< 0x00 (ignored by DLL)                 */
 } redboard_input_report_t;
 
@@ -88,7 +65,7 @@ _Static_assert(sizeof(redboard_input_report_t) == 9U,
                "RedBoard input report must be 9 bytes");
 
 /**
- * @brief  Reorder air_read() bits (bit n = beam n+1, bottom first) into
+ * @brief  Reorder the air bits (bit n = beam n+1, bottom first) into
  *         RedBoard button bits: beam1 -> bit3, beams2..4 -> bits0..2,
  *         beams5..6 -> bits4..5. Inverse of the DLL's conversion.
  */
@@ -96,8 +73,8 @@ uint16_t redboard_air_to_buttons(uint8_t air_mask);
 
 /**
  * @brief  Build the input report from current state.
- * @param  slider_mask  touch_mask(), bit n = zone n
- * @param  air_mask     air_read(), 6 bits
+ * @param  slider_mask  bit n = game cell n (from zones_to_cells())
+ * @param  air_mask     bit n = beam n+1 blocked, 6 bits
  */
 void redboard_hid_build(redboard_input_report_t *r, uint32_t slider_mask,
                         uint8_t air_mask);

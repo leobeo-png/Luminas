@@ -1,6 +1,4 @@
-/**
- * @file    usb_descriptors.c
- * @brief   Composite device: HID game input, HID lights, CDC.
+/* Composite device: HID game input, HID lights, CDC.
  *
  * Interface compatibility with the RedBoard chuniio DLL (CrazyRedMachine/
  * RedBoard, commit 597e5a3, io_dll/src/chuniio/chuniio.c + utils/hid_impl.c):
@@ -12,15 +10,13 @@
  *     ID + 48. No OUT endpoint: Windows then uses SET_REPORT on endpoint 0.
  *   - Compressed lights: HidD_SetFeature() of 64 bytes (ID 0x0B + 63).
  * Report descriptors written from those sizes and the HID 1.11 specification.
- *
- * @traces  SR-I-01, SR-I-02, SR-I-03, SR-I-07, SR-P-03
  */
 #include <string.h>
 
 #include "pico/unique_id.h"
 #include "tusb.h"
 
-#include "app/redboard_hid.h"
+#include "redboard_hid.h"
 
 enum
 {

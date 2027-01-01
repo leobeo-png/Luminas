@@ -1,43 +1,30 @@
-# Luminas firmware (RP2040, pico-sdk + TinyUSB)
+# Luminas firmware (rev A)
 
-Status: **Phase 1 draft — module headers only, for review.** No implementation yet.
+RP2040, pico-sdk 2.3.1, TinyUSB. Open **this folder** in VS Code and build it with the Raspberry Pi Pico extension.
 
-Source docs: "Luminas Architecture - Phase 1" v0.4 (§7 software architecture, §3 pin map), "Luminas Requirements - Phase 0".
+| File | What it does |
+| --- | --- |
+| `main.c` | Core 1: touch loop. Core 0: USB, LEDs, COM port |
+| `pins.h` | Pin map |
+| `touch.c` | MPR121 setup and reading, baseline, thresholds, zone to game cell |
+| `redboard_hid.c`, `redboard_hid_leds.c` | Input report and light reports in RedBoard's format |
+| `usb_descriptors.c`, `tusb_config.h` | USB device: game input, lights, COM port |
+| `leds.c` | LED colours, brightness, current limiter |
+| `ws2812_pio.c`, `ws2812b.pio` | LED data output with PIO and DMA |
+| `lzfx.c` | Unpacks compressed light reports |
+| `test/` | Bring-up projects, each with its own `CMakeLists.txt`. Open the project's folder to build it |
 
-## Layout
+`test/usb_led_test` is the version that was first played in game (31 Dec 2026). The main firmware is based on it. Keep it as a fallback.
 
-```
-src/
-  board/  luminas_pins.h        pin map + I2C addresses
-  hal/    i2c_bus.h             bounded I2C, recovery, counters
-          ws2812_pio.h          PIO0 + DMA LED output
-          adc_air.h             ADC0/ADC1 single-shot reads
-          gpio_dbg.h            DBG0..2 latency markers
-          flash_store.h         calibration sector (NEW, see below)
-  drv/    mpr121.h              touch controller driver
-          ir_air.h              IR beam scanner (timer state machine)
-  svc/    touch.h               zone mapping, debounce, chip validity
-          air.h                 beam decision, hysteresis, saturation
-          leds.h                frame build, brightness, current limiter
-          calib.h               calibration record, CRC
-  app/    redboard_hid.h        RedBoard HID input/LED reports
-          cli.h                 CDC command line
-          core_shared.h         inter-core data, watchdog heartbeat
-```
+COM port keys: `+` / `-` brightness, `t` touch log on/off, `b` reboot to BOOTSEL.
 
-Rule: a layer calls only the layer below it. `svc/` and `app/` logic has no pico-sdk includes and is unit-tested on the host (Unity + ctest). Driver headers include only `hal/` headers, so drivers are tested against mocks (`test/mock_i2c_bus.c`, later).
+## Not done yet
 
-Every header starts with the same contract block: `@layer @core @depends @timing @errors @isr @traces`.
+- I2C: one deadline per transfer, bus recovery, error counters
+- Watchdog that also notices a stopped touch loop
+- IR air towers
+- Touch thresholds with the acrylic on; measured LED current
 
-## Review points (changes vs Architecture v0.4)
+## Prior work
 
-1. **Thresholding moved from `drv/ir_air` to `svc/air`.** The driver only produces raw OFF/ON samples; `air_read()` and `air_saturated()` live in `svc/air.h`. Reason: decision logic becomes host-testable.
-2. **New `hal/flash_store`** split out of `svc/calib`, so `calib` stays pure.
-3. **New `app/core_shared.h`**: live masks (lock-free) and diagnostics (seqlock).
-4. **MPR121 does touch/release hysteresis in hardware**; `svc/touch` only debounces, maps electrodes to zones and tracks chip validity.
-5. **`mpr121.h` has its own error enum** (`mpr121_err_t`, incl. over-current flag OVCF); the bus error is kept in `dev->last_bus_err`.
-6. **`redboard_hid.h` reviewed against chuniio.c**: 9-byte input report (also served via GET_REPORT), air bits reordered (`redboard_air_to_buttons`), START→segatools Test, SERVICE/TEST→segatools Service, no coin over HID, LED reports 4/5 (48+48), 6 (18, ignored), 0x0B (LZFX, max 62 data bytes).
-7. **Electrode → zone**: chip 0 and 1 use ELE0–11, chip 2 uses ELE0–7; chip 2 ELE8–11 unused (must be the highest ones, ECR enables electrodes contiguously).
-8. **No operator buttons (D13)**: Test/Service/Coin on the PC keyboard; GP16–18 are spare.
-
-Host syntax check: `gcc -std=c11 -Wall -Wextra -Werror -fsyntax-only -Isrc src/*/*.h`.
+pico-sdk (BSD-3), TinyUSB (MIT). RedBoard, commit 597e5a3: report formats, VID/PID. LZFX/LZF: stream format. NXP MPR121 datasheet and AN3889.

@@ -33,8 +33,8 @@ project(usb_led_test C CXX ASM)
 # Initialise the Raspberry Pi Pico SDK
 pico_sdk_init()
 
-# Shared firmware sources (firmware/src)
-set(LUM_SRC ${CMAKE_CURRENT_LIST_DIR}/../../src)
+# Shared firmware sources (firmware/)
+set(LUM_SRC ${CMAKE_CURRENT_LIST_DIR}/../..)
 
 # Add executable. Default name is the project name, version 0.1
 
@@ -42,14 +42,14 @@ add_executable(usb_led_test
     main.c
     touch_raw.c
     led_selftest.c
-    ${LUM_SRC}/usb/usb_descriptors.c
-    ${LUM_SRC}/app/redboard_hid.c
-    ${LUM_SRC}/app/redboard_hid_leds.c
-    ${LUM_SRC}/app/lzfx.c
-    ${LUM_SRC}/svc/leds.c
-    ${LUM_SRC}/hal/ws2812_pio.c)
+    ${LUM_SRC}/usb_descriptors.c
+    ${LUM_SRC}/redboard_hid.c
+    ${LUM_SRC}/redboard_hid_leds.c
+    ${LUM_SRC}/lzfx.c
+    ${LUM_SRC}/leds.c
+    ${LUM_SRC}/ws2812_pio.c)
 
-pico_generate_pio_header(usb_led_test ${LUM_SRC}/hal/ws2812b.pio)
+pico_generate_pio_header(usb_led_test ${LUM_SRC}/ws2812b.pio)
 
 pico_set_program_name(usb_led_test "usb_led_test")
 pico_set_program_version(usb_led_test "0.1")
@@ -66,14 +66,13 @@ target_link_libraries(usb_led_test
 
 # Add the standard include files to the build
 target_include_directories(usb_led_test PRIVATE
-        ${LUM_SRC}          # "app/redboard_hid.h"
-        ${LUM_SRC}/usb      # tusb_config.h, included by TinyUSB
+        ${LUM_SRC}          # redboard_hid.h, tusb_config.h, ...
 )
 
-set_source_files_properties(main.c touch_raw.c led_selftest.c ${LUM_SRC}/usb/usb_descriptors.c
-    ${LUM_SRC}/app/redboard_hid.c
-    ${LUM_SRC}/app/redboard_hid_leds.c ${LUM_SRC}/app/lzfx.c
-    ${LUM_SRC}/svc/leds.c ${LUM_SRC}/hal/ws2812_pio.c
+set_source_files_properties(main.c touch_raw.c led_selftest.c ${LUM_SRC}/usb_descriptors.c
+    ${LUM_SRC}/redboard_hid.c
+    ${LUM_SRC}/redboard_hid_leds.c ${LUM_SRC}/lzfx.c
+    ${LUM_SRC}/leds.c ${LUM_SRC}/ws2812_pio.c
     PROPERTIES COMPILE_OPTIONS "-Wall;-Wextra;-Werror")
 
 pico_add_extra_outputs(usb_led_test)

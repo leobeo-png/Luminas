@@ -1,6 +1,4 @@
-/**
- * @file    lzfx.c
- * @brief   LZFX decompressor. Contract: lzfx.h
+/* LZFX decompressor, see lzfx.h.
  *
  * Stream = sequence of items, each starting with a control byte LLLooooo:
  *   LLL = 0      literal run: the next ooooo + 1 bytes are copied
@@ -8,7 +6,7 @@
  *   LLL = 7      back-reference, length 7 + next byte + 2
  * A back-reference ends with the low offset byte; distance = offset + 1.
  */
-#include "app/lzfx.h"
+#include "lzfx.h"
 
 int lzfx_unpack(const uint8_t *in, size_t in_len, uint8_t *out, size_t out_cap)
 {

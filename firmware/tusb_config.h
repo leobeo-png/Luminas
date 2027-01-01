@@ -1,7 +1,4 @@
-/**
- * @file    tusb_config.h
- * @brief   TinyUSB configuration: HID game input + HID lights + CDC.
- */
+/* TinyUSB configuration: HID game input + HID lights + CDC (COM port). */
 #ifndef TUSB_CONFIG_H
 #define TUSB_CONFIG_H
 

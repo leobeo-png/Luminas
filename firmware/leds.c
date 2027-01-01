@@ -1,12 +1,7 @@
-/**
- * @file    leds.c
- * @brief   LED frame builder and current limiter. Contract: leds.h
- *
- * Pure logic, no pico-sdk includes.
- */
+/* LED frame builder and current limiter, see leds.h. */
 #include <string.h>
 
-#include "svc/leds.h"
+#include "leds.h"
 
 #define SCALE_ONE   256u        /* scale factor 1.0 */
 
@@ -36,12 +31,10 @@ static uint32_t limit_scale(uint32_t sum)
     /*   1. ma = sum_to_ma(sum)
      *   2. within the allowance: return SCALE_ONE
      *   3. otherwise return the fraction allowance / ma, in 1/256 steps.
-     *      Integer maths: multiply before you divide.
-     *
-     * Until then every frame gets a fixed 27 %. That is safe even for all
-     * LEDs white, but needlessly dark for normal frames. */
+     *      Integer maths: multiply before you divide. */
     uint32_t ma = sum_to_ma(sum);
-    if (ma <= cfg.allowance_ma) {
+    if (ma <= cfg.allowance_ma)
+    {
         return SCALE_ONE;
     }
     return SCALE_ONE * cfg.allowance_ma / ma;

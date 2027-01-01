@@ -11,7 +11,7 @@
 #include "pico/stdlib.h"
 #include "tusb.h"
 
-#include "app/redboard_hid.h"
+#include "redboard_hid.h"
 #include "touch_raw.h"
 
 #define STATUS_US   1000000u

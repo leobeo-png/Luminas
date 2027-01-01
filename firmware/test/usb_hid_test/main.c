@@ -10,7 +10,7 @@
 #include "pico/stdlib.h"
 #include "tusb.h"
 
-#include "app/redboard_hid.h"
+#include "redboard_hid.h"
 
 #define STEP_US     250000u     /* fake touch moves every 250 ms */
 #define STATUS_US   1000000u

@@ -1,8 +1,5 @@
-/**
- * @file    ws2812_pio.c
- * @brief   WS2812B output via PIO0 + DMA. Contract: ws2812_pio.h
- */
-#include "hal/ws2812_pio.h"
+/* WS2812B output with PIO0 and DMA, see ws2812_pio.h. */
+#include "ws2812_pio.h"
 
 #include "hardware/clocks.h"
 #include "hardware/dma.h"

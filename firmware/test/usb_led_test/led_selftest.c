@@ -4,8 +4,8 @@
 
 #include <string.h>
 
-#include "app/redboard_hid.h"
-#include "svc/leds.h"
+#include "redboard_hid.h"
+#include "leds.h"
 
 #define T0          1000u
 #define GRB(r, g, b) ((((uint32_t)(g) << 16) | ((uint32_t)(r) << 8) | (uint32_t)(b)) << 8)

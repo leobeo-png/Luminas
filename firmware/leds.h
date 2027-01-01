@@ -1,20 +1,9 @@
-/**
- * @file    leds.h
- * @brief   LED frame builder: host BRG data or local fallback, brightness,
- *          and a current limiter against the USB budget.
+/* LED frame: the game's colours or local touch feedback, brightness, and a
+ * current limiter for the USB budget. Pure logic: main.c passes the frame to
+ * ws2812_pio.
  *
- * @layer   svc (pure logic; host unit-tested)
- * @core    0
- * @depends none (output passed to hal/ws2812_pio by main_core0)
- * @timing  leds_build_frame(): 31 LEDs, < 50 us.
- * @errors  None; out-of-range values are clamped.
- * @isr     Not called from ISRs.
- * @traces  SR-F-06, SR-F-07, SR-E-01, SR-E-02, SR-P-07
- *
- * Current model (Architecture §5): I = sum(R+G+B)/255 x ma_per_channel.
- * The frame is scaled down uniformly until I <= allowance_ma (313 mA in
- * power budget v1). Use the per-channel current measured in Phase 6.
- */
+ * Current model: I = sum(R+G+B) / 255 x ma_per_channel. The whole frame is
+ * dimmed until I <= allowance_ma (SR-E-01, SR-E-02). */
 #ifndef LEDS_H
 #define LEDS_H
 
