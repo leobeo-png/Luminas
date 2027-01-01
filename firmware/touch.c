@@ -80,7 +80,7 @@ uint32_t zones_to_cells(uint32_t zone_mask)
 #define MAX_READING_BYTES   24
 
 #define I2C_HZ          400000
-#define I2C_TMO_US      3000
+#define I2C_TMO_US      1000
 #define RETRY_SCANS     500     /* re-init a failed chip after this many scans */
 
 static const uint8_t ADDR[TOUCH_N_CHIPS]  = {0x5A, 0x5B, 0x5C};
@@ -96,11 +96,12 @@ static bool reg_write(uint8_t addr, uint8_t reg, uint8_t val)
 
 static bool reg_read(uint8_t addr, uint8_t reg, uint8_t *buf, size_t len)
 {
-    if (i2c_write_timeout_us(i2c0, addr, &reg, 1, true, I2C_TMO_US) != 1)
+    absolute_time_t deadline = make_timeout_time_us(I2C_TMO_US);
+    if (i2c_write_blocking_until(i2c0, addr, &reg, 1, true, deadline) != 1)
     {
         return false;
     }
-    return i2c_read_timeout_us(i2c0, addr, buf, len, false, I2C_TMO_US) == (int)len;
+    return i2c_read_blocking_until(i2c0, addr, buf, len, false, deadline) == (int)len;
 }
 
 static bool chip_init(int c)
